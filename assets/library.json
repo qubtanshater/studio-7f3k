@@ -1,8 +1,8 @@
 [
- {"id":"shater","title":"الشاطر — القبطان","file":"sheet-shater.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
- {"id":"roaa","title":"رؤى","file":"sheet-roaa.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
- {"id":"saber","title":"عم صابر","file":"sheet-saber.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
- {"id":"melqat","title":"ملقاط","file":"sheet-melqat.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
- {"id":"loz","title":"لوز — الفقمة","file":"sheet-loz.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
- {"id":"bolbol","title":"بُلبُل — البجعة","file":"sheet-bolbol.png","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"}
+ {"id":"shater","title":"الشاطر — القبطان","file":"sheet-shater.png","thumb":"thumbs/sheet-shater.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
+ {"id":"roaa","title":"رؤى","file":"sheet-roaa.png","thumb":"thumbs/sheet-roaa.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
+ {"id":"saber","title":"عم صابر","file":"sheet-saber.png","thumb":"thumbs/sheet-saber.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
+ {"id":"melqat","title":"ملقاط","file":"sheet-melqat.png","thumb":"thumbs/sheet-melqat.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
+ {"id":"loz","title":"لوز — الفقمة","file":"sheet-loz.png","thumb":"thumbs/sheet-loz.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"},
+ {"id":"bolbol","title":"بُلبُل — البجعة","file":"sheet-bolbol.png","thumb":"thumbs/sheet-bolbol.jpg","note":"ست لفات، ٦ تعبيرات، ٤ أوضاع، ألوان ثابتة"}
 ]
